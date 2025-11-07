@@ -1,0 +1,17 @@
+{
+  "name": "shishu-vahan",
+  "version": "1.0.0",
+  "description": "This is a Minimum Viable Product (MVP) for a school bus tracking system that allows parents to see their assigned bus's live location on a map and send an emergency SOS alert to an admin and the driver.",
+  "main": "test-backend.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "mongoose": "^8.19.3"
+  }
+}
